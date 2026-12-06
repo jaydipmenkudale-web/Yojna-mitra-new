@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dceeea">
+  <title>योजना मित्र – सरकारी योजना शोधा</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-mode">
+  <main id="auth-screen" class="auth-screen">
+    <div class="auth-orb auth-orb-one" aria-hidden="true"></div><div class="auth-orb auth-orb-two" aria-hidden="true"></div>
+    <div class="auth-topbar">
+      <div class="language-switch" role="group" aria-label="Language"><button type="button" class="language-option active" data-lang="mr" aria-pressed="true">मराठी</button><button type="button" class="language-option" data-lang="en" aria-pressed="false">English</button></div>
+      <button type="button" id="voice-help" class="help-orb" aria-label="Voice help" title="Voice help">🗣️</button>
+    </div>
+    <section class="auth-layout" aria-label="Yojana Mitra account access">
+      <div class="auth-intro">
+        <div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 7a8 8 0 0 0-8 8v9a8 8 0 0 0 16 0v-9a8 8 0 0 0-8-8Z"/><path d="M11 23a13 13 0 0 0 26 0M24 36v6m-8 0h16"/></svg></div>
+        <h1 data-i18n="brand">योजना मित्र</h1>
+        <p class="intro-copy" data-i18n="intro">सरकारी योजनांसाठी आवाज-आधारित AI मदतनीस</p>
+        <div class="feature-list">
+          <div class="feature-row"><span aria-hidden="true">🔔</span><span data-i18n="feature1">पात्र होताच सूचना</span></div>
+          <div class="feature-row"><span aria-hidden="true">🫧</span><span data-i18n="feature2">माहिती कोणत्याही मोबाईलवर जतन</span></div>
+          <div class="feature-row"><span aria-hidden="true">📄</span><span data-i18n="feature3">कागदपत्रे व अर्जांचा मागोवा</span></div>
+          <div class="feature-row"><span aria-hidden="true">🗣️</span><span data-i18n="feature4">मराठी / English</span></div>
+        </div>
+      </div>
+      <section class="auth-card" aria-labelledby="welcome-title">
+        <div class="auth-heading"><h2 id="welcome-title" data-i18n="loginTitle">लॉगिन करा</h2></div>
+        <p class="auth-subtitle" data-i18n="subtitle">तुमची माहिती सुरक्षित ठेवा आणि पात्र योजनांच्या सूचना मिळवा.</p>
+        <div class="auth-tabs" role="tablist"><button type="button" class="auth-tab active" id="login-tab" role="tab" aria-selected="true" data-mode="login" data-i18n="login">लॉगिन</button><button type="button" class="auth-tab" id="register-tab" role="tab" aria-selected="false" data-mode="register" data-i18n="register">नवीन खाते</button></div>
+        <form id="auth-form" novalidate>
+          <div class="field-group"><label for="mobile" data-i18n="mobileLabel">मोबाईल क्रमांक</label><div class="input-shell"><input id="mobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="10" placeholder="9XXXXXXXXX" required aria-describedby="mobile-error"></div><small class="field-error" id="mobile-error"></small></div>
+          <div class="field-group"><div class="field-label-row"><label for="password" data-i18n="passwordLabel">पासवर्ड</label><button type="button" class="text-link forgot-link" id="forgot-button" data-i18n="forgot">पासवर्ड विसरलात?</button></div><div class="password-row"><div class="input-shell"><input id="password" name="password" type="password" autocomplete="current-password" placeholder="" required aria-describedby="password-error"></div><button type="button" class="show-password" id="password-toggle" data-i18n="showPassword">दाखवा</button></div><small class="field-error" id="password-error"></small><small class="password-hint" id="password-hint" data-i18n="passwordHint">किमान ८ अक्षरे वापरा.</small></div>
+          <p id="auth-message" class="auth-message" role="status" aria-live="polite"></p>
+          <button type="submit" class="submit-button" id="auth-submit"><span data-i18n="continue">लॉगिन</span></button>
+        </form>
+        <button type="button" id="guest-button" class="guest-button" data-i18n="guest">लॉगिनशिवाय पुढे जा →</button>
+      </section>
+    </section>
+    <footer class="auth-footer"><span data-i18n="footer">योजना मित्र · सरकारी योजनांसाठी तुमचा विश्वासू साथी</span><span>© 2026</span></footer>
+  </main>
+  <div id="app-shell" class="app-shell" hidden>
+    <header><div><h1>🎙️ योजना मित्र <small>Voice-first AI for government schemes</small></h1></div><div class="sp"></div>
+      <span id="aib" class="tag"></span><div class="app-language" role="group" aria-label="Checklist language"><button id="docs-mr" class="active" aria-pressed="true">मराठी</button><button id="docs-en" aria-pressed="false">English</button></div><label><input type="checkbox" id="tts" checked> 🔊 वाचून दाखवा</label>
+      <button id="demo">नमुना प्रोफाइल</button><button id="reset">पुन्हा सुरू</button><button id="logout" class="logout-button">लॉग आउट</button>
+    </header>
+    <div class="wrap"><section class="card"><div id="chat"></div><div class="chips" id="chips"></div>
+      <div class="row"><button class="mic" id="mic" title="बोला" aria-label="बोला">🎤</button><input id="txt" placeholder="बोला किंवा लिहा… (उदा. मी ३८ वर्षांची महिला शेतकरी, १ एकर जमीन)"><button class="go" id="send">पाठवा</button></div><div class="disc" id="sr"></div></section>
+      <aside><div class="card"><b>तुमची माहिती / Your profile</b><div class="bar"><i id="pb"></i></div><div class="prof" id="prof"></div></div><div id="res"></div></aside></div>
+    <div id="modal"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
+

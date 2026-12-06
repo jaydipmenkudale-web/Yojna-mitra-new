@@ -1,0 +1,1332 @@
+[
+  {
+    "id": "kisan",
+    "name": "पीएम-किसान सन्मान निधी",
+    "en": "PM-KISAN",
+    "benefit": "₹६,००० / वर्ष (३ हप्ते)",
+    "rules": [
+      {
+        "f": "farmer",
+        "op": "eq",
+        "v": true,
+        "label": "शेतकरी आहात"
+      },
+      {
+        "f": "taxpayer",
+        "op": "eq",
+        "v": false,
+        "label": "कुटुंबात आयकरदाता नाही"
+      }
+    ],
+    "docs": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "mr": "आधार कार्ड / क्रमांक",
+          "en": "Aadhaar card / number"
+        },
+        "purpose": {
+          "mr": "ओळख पडताळणी आणि अनिवार्य e-KYC साठी.",
+          "en": "For identity verification and mandatory e-KYC."
+        },
+        "where": {
+          "mr": "UIDAI पोर्टल किंवा जवळच्या आधार सेवा केंद्रातून.",
+          "en": "Through UIDAI or a nearby Aadhaar Seva Kendra."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "bank",
+        "name": {
+          "mr": "बँक खाते क्रमांक व IFSC",
+          "en": "Bank account number and IFSC"
+        },
+        "purpose": {
+          "mr": "DBT लाभ थेट खात्यात जमा करण्यासाठी. पासबुकची प्रत सोबत ठेवा.",
+          "en": "For direct benefit transfer. Keep a passbook copy."
+        },
+        "where": {
+          "mr": "बँक शाखेतून पासबुक किंवा खाते विवरण घ्या.",
+          "en": "Get a passbook or account statement from your bank."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "land",
+        "name": {
+          "mr": "जमिनीचा नोंद उतारा (७/१२ / ८अ)",
+          "en": "Land record extract (7/12 / 8A)"
+        },
+        "purpose": {
+          "mr": "जमीनधारक शेतकरी कुटुंबाची राज्याकडून होणारी पडताळणी.",
+          "en": "For state verification of the landholding farmer family."
+        },
+        "where": {
+          "mr": "महाभूलेखवरून उतारा पहा/डाउनलोड करा किंवा तलाठी कार्यालयात मागवा.",
+          "en": "View/download via Mahabhulekh or request it from the Talathi."
+        },
+        "required": "conditional",
+        "note": {
+          "mr": "अधिकृत FAQ मध्ये राज्याच्या land records वरून ओळख सांगितली आहे; प्रत्येक अर्जदाराने स्वतंत्रपणे ७/१२ अपलोड करणे आवश्यक असे नमूद नाही.",
+          "en": "The official FAQ says states use land records; it does not say every applicant must separately upload a 7/12."
+        }
+      },
+      {
+        "id": "mobile",
+        "name": {
+          "mr": "नोंदणीकृत मोबाईल क्रमांक",
+          "en": "Registered mobile number"
+        },
+        "purpose": {
+          "mr": "OTP, e-KYC आणि हप्त्यांच्या सूचनांसाठी.",
+          "en": "For OTPs, e-KYC and installment updates."
+        },
+        "where": {
+          "mr": "तुमच्या नावावर वापरात असलेला मोबाईल क्रमांक द्या.",
+          "en": "Use an active mobile number you can access."
+        },
+        "required": "optional",
+        "note": {
+          "mr": "अधिकृत FAQ नुसार मोबाईल क्रमांक अनिवार्य नाही; उपलब्ध असल्यास सूचना मिळतात.",
+          "en": "The official FAQ says a mobile number is not mandatory; it can be used for updates."
+        }
+      },
+      {
+        "id": "alt-id",
+        "name": {
+          "mr": "आधार नसेल तर सरकारी ओळखपत्र",
+          "en": "Government ID if Aadhaar has not been issued"
+        },
+        "purpose": {
+          "mr": "आधार नोंदणी क्रमांकासोबत ओळख पडताळणीसाठी पर्यायी पुरावा.",
+          "en": "Alternative identity proof with Aadhaar enrolment ID if Aadhaar has not been issued."
+        },
+        "where": {
+          "mr": "मतदार ओळखपत्र, मनरेगा जॉब कार्ड किंवा अधिकृत सरकारी ओळखपत्र.",
+          "en": "Voter ID, MGNREGA job card or another government-issued ID."
+        },
+        "required": "conditional",
+        "note": {
+          "mr": "आधार उपलब्ध नसलेल्या मर्यादित प्रकरणांसाठी अधिकृत FAQ मध्ये नमूद.",
+          "en": "Listed in the official FAQ for limited cases where Aadhaar has not been issued."
+        }
+      }
+    ],
+    "checklistNote": {
+      "mr": "PM-किसानची नोंदणी व e-KYC अधिकृत पोर्टलवर तपासा. जमीनधारक कुटुंबांची ओळख राज्याच्या जमिनीच्या नोंदींवरून केली जाते; ७/१२ किंवा ८अची प्रत स्थानिक पडताळणीसाठी जवळ ठेवा.",
+      "en": "Check registration and e-KYC on the official PM-KISAN portal. States identify landholding families from land records; keep a 7/12 or 8A extract handy for local verification."
+    },
+    "sources": [
+      {
+        "mr": "PM-किसान अधिकृत FAQ",
+        "en": "Official PM-KISAN FAQ",
+        "url": "https://pmkisan.gov.in/Documents/FAQPMKISAN.pdf"
+      },
+      {
+        "mr": "PM-किसान पोर्टल",
+        "en": "PM-KISAN portal",
+        "url": "https://pmkisan.gov.in/"
+      }
+    ]
+  },
+  {
+    "id": "namo",
+    "name": "नमो शेतकरी महासन्मान निधी",
+    "en": "Namo Shetkari (Maharashtra)",
+    "benefit": "₹६,००० / वर्ष (PM-KISAN शिवाय)",
+    "rules": [
+      {
+        "f": "farmer",
+        "op": "eq",
+        "v": true,
+        "label": "शेतकरी आहात"
+      },
+      {
+        "f": "taxpayer",
+        "op": "eq",
+        "v": false,
+        "label": "कुटुंबात आयकरदाता नाही"
+      }
+    ],
+    "docs": [
+      {
+        "id": "pmkisan",
+        "name": {
+          "mr": "PM-किसान नोंदणी क्रमांक / लाभार्थी स्थिती",
+          "en": "PM-KISAN registration number / beneficiary status"
+        },
+        "purpose": {
+          "mr": "नमो लाभार्थी ओळख PM-किसान पात्रतेशी जोडण्यासाठी.",
+          "en": "To verify Namo beneficiary identity against PM-KISAN eligibility."
+        },
+        "where": {
+          "mr": "PM-किसान पोर्टलवरील “Know Your Status” मधून क्रमांक/स्थिती तपासा.",
+          "en": "Check the number/status using “Know Your Status” on PM-KISAN."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "aadhaar",
+        "name": {
+          "mr": "आधार व e-KYC स्थिती",
+          "en": "Aadhaar and e-KYC status"
+        },
+        "purpose": {
+          "mr": "PM-किसान जोडलेल्या नोंदीची ओळख पडताळणी.",
+          "en": "Identity verification for the linked PM-KISAN record."
+        },
+        "where": {
+          "mr": "UIDAI / PM-किसान पोर्टल किंवा CSC सेवा केंद्र.",
+          "en": "UIDAI / PM-KISAN portal or a CSC."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "bank",
+        "name": {
+          "mr": "बँक खाते क्रमांक व IFSC",
+          "en": "Bank account number and IFSC"
+        },
+        "purpose": {
+          "mr": "DBT हप्ता जमा व खाते पडताळणीसाठी.",
+          "en": "For DBT installments and account validation."
+        },
+        "where": {
+          "mr": "बँकेचे पासबुक किंवा खाते विवरण.",
+          "en": "Bank passbook or account statement."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "mobile",
+        "name": {
+          "mr": "PM-किसानशी जोडलेला मोबाईल",
+          "en": "Mobile linked to PM-KISAN"
+        },
+        "purpose": {
+          "mr": "OTP व लाभस्थिती सूचना मिळवण्यासाठी.",
+          "en": "For OTPs and beneficiary status updates."
+        },
+        "where": {
+          "mr": "PM-किसान पोर्टल/CSC येथे मोबाईल क्रमांक अद्ययावत करा.",
+          "en": "Update the number on PM-KISAN or at a CSC."
+        },
+        "required": "optional",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      }
+    ],
+    "checklistNote": {
+      "mr": "नमो शेतकरी लाभ PM-किसान पात्र लाभार्थ्यांशी जोडलेला आहे. स्वतंत्र नमो अर्जासाठी वेगळी संपूर्ण कागदपत्र यादी उपलब्ध अधिकृत पानावर आढळली नाही; खालील PM-किसान नोंदणी/DBT कागदपत्रे तयार ठेवा आणि कृषी कार्यालयात पुष्टी करा.",
+      "en": "Namo Shetkari benefits are linked to eligible PM-KISAN beneficiaries. An independent complete document list was not available on the official page; keep the PM-KISAN/DBT items below ready and confirm with the Agriculture Office."
+    },
+    "sources": [
+      {
+        "mr": "महाराष्ट्र शासन निर्णय: नमो शेतकरी",
+        "en": "Maharashtra GR: Namo Shetkari",
+        "url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202503261921008801.pdf"
+      },
+      {
+        "mr": "PM-किसान अधिकृत FAQ",
+        "en": "Official PM-KISAN FAQ",
+        "url": "https://pmkisan.gov.in/Documents/FAQPMKISAN.pdf"
+      },
+      {
+        "mr": "महाडीबीटी योजना पोर्टल",
+        "en": "MahaDBT scheme portal",
+        "url": "https://mahadbt.maharashtra.gov.in/home"
+      }
+    ]
+  },
+  {
+    "id": "ladki",
+    "name": "मुख्यमंत्री माझी लाडकी बहीण",
+    "en": "Ladki Bahin (Maharashtra)",
+    "benefit": "₹१,५०० / महिना (अंदाजे)",
+    "rules": [
+      {
+        "f": "female",
+        "op": "eq",
+        "v": true,
+        "label": "महिला आहात"
+      },
+      {
+        "f": "age",
+        "op": "between",
+        "v": [
+          21,
+          65
+        ],
+        "label": "वय २१–६५ वर्षे"
+      },
+      {
+        "f": "income",
+        "op": "lte",
+        "v": 250000,
+        "label": "कुटुंब उत्पन्न ₹२.५ लाखांपर्यंत"
+      }
+    ],
+    "docs": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "mr": "आधार कार्ड",
+          "en": "Aadhaar card"
+        },
+        "purpose": {
+          "mr": "ओळख आणि अर्जातील नावाची अचूक जुळवणी.",
+          "en": "Identity and name matching on the application."
+        },
+        "where": {
+          "mr": "UIDAI पोर्टल किंवा आधार सेवा केंद्र.",
+          "en": "UIDAI portal or Aadhaar Seva Kendra."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "domicile",
+        "name": {
+          "mr": "अधिवास प्रमाणपत्र",
+          "en": "Domicile certificate"
+        },
+        "purpose": {
+          "mr": "महाराष्ट्रातील अधिवास सिद्ध करण्यासाठी.",
+          "en": "To establish Maharashtra domicile."
+        },
+        "where": {
+          "mr": "आपले सरकार सेवा केंद्र / तहसील कार्यालय.",
+          "en": "Aaple Sarkar Seva Kendra / Tahsil office."
+        },
+        "required": "conditional",
+        "note": {
+          "mr": "अधिवास प्रमाणपत्र नसेल तर अधिकृत यादीतील १५ वर्षांपूर्वीचे रेशनकार्ड/मतदार ओळखपत्र, जन्म प्रमाणपत्र किंवा शाळा सोडल्याचा दाखला यापैकी एक.",
+          "en": "If unavailable, use one official alternative: 15-year-old ration card/voter ID, birth certificate or school leaving certificate."
+        }
+      },
+      {
+        "id": "husband-domicile",
+        "name": {
+          "mr": "पतीचा अधिवास / जुना रहिवास पुरावा",
+          "en": "Husband’s domicile / older residence proof"
+        },
+        "purpose": {
+          "mr": "परराज्यात जन्मलेल्या महिलेचा महाराष्ट्राशी पात्रतेचा संबंध सिद्ध करण्यासाठी.",
+          "en": "To establish the Maharashtra connection for an applicant born outside the state."
+        },
+        "where": {
+          "mr": "पतीचे अधिवास प्रमाणपत्र किंवा अधिकृत यादीतील जुना रेशनकार्ड/मतदार/जन्म/शाळा दाखला.",
+          "en": "Husband’s domicile certificate or one of the listed older residence/birth/school records."
+        },
+        "required": "conditional",
+        "note": {
+          "mr": "फक्त महिलेचा जन्म परराज्यात झाला असल्यास.",
+          "en": "Only if the applicant was born outside Maharashtra."
+        }
+      },
+      {
+        "id": "income",
+        "name": {
+          "mr": "वार्षिक उत्पन्न प्रमाणपत्र",
+          "en": "Annual income certificate"
+        },
+        "purpose": {
+          "mr": "कुटुंबाचे वार्षिक उत्पन्न ₹२.५ लाख मर्यादेत असल्याचा पुरावा.",
+          "en": "Proof that annual family income is within ₹250,000."
+        },
+        "where": {
+          "mr": "तहसील कार्यालय / आपले सरकार सेवा केंद्र.",
+          "en": "Tahsil office / Aaple Sarkar Seva Kendra."
+        },
+        "required": "conditional",
+        "note": {
+          "mr": "पिवळे किंवा केशरी रेशनकार्ड असल्यास लागत नाही; शुभ्र कार्ड/रेशनकार्ड नसल्यास आवश्यक.",
+          "en": "Not needed with a yellow/orange ration card; required with a white card or no ration card."
+        }
+      },
+      {
+        "id": "marriage",
+        "name": {
+          "mr": "विवाह प्रमाणपत्र व पतीचे रेशनकार्ड",
+          "en": "Marriage certificate and husband’s ration card"
+        },
+        "purpose": {
+          "mr": "नवविवाहितेचे नाव रेशनकार्डवर नसताना पतीचे कार्ड उत्पन्न पुरावा म्हणून जोडण्यासाठी.",
+          "en": "Lets a newly married applicant use her husband’s ration card as income proof when her name is not yet on the card."
+        },
+        "where": {
+          "mr": "विवाह प्रमाणपत्र नोंदणी कार्यालयातून; रेशनकार्ड कुटुंबाकडून/पुरवठा विभागातून.",
+          "en": "Marriage certificate from the Registrar; ration card from the family / Food and Civil Supplies office."
+        },
+        "required": "conditional",
+        "note": {
+          "mr": "फक्त अधिकृत यादीत नमूद नवविवाहित प्रकरणासाठी.",
+          "en": "Only for the newly married situation described by the official checklist."
+        }
+      },
+      {
+        "id": "bank",
+        "name": {
+          "mr": "आधार-जोडलेले बँक खाते तपशील",
+          "en": "Aadhaar-linked bank account details"
+        },
+        "purpose": {
+          "mr": "DBT लाभ जमा करण्यासाठी.",
+          "en": "For DBT benefit payments."
+        },
+        "where": {
+          "mr": "बँक शाखेत पासबुक घ्या आणि खाते आधारशी जोडलेले असल्याची खात्री करा.",
+          "en": "Get a passbook from your bank and confirm Aadhaar seeding."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "undertaking-photo",
+        "name": {
+          "mr": "हमीपत्र आणि फोटो",
+          "en": "Undertaking and photograph"
+        },
+        "purpose": {
+          "mr": "अर्जदाराचे स्वयंघोषणापत्र व ओळख नोंदीसाठी फोटो.",
+          "en": "Applicant declaration and photograph for the application record."
+        },
+        "where": {
+          "mr": "अधिकृत अर्ज/पोर्टलवरील हमीपत्र डाउनलोड करून भरा; अलीकडील फोटो जोडा.",
+          "en": "Download the undertaking from the official form/portal, complete it and attach a recent photo."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      }
+    ],
+    "checklistNote": {
+      "mr": "अधिकृत योजनेच्या कागदपत्र पानानुसार काही पुरावे पर्यायी किंवा परिस्थितीनुसार आहेत. पिवळे/केशरी रेशन कार्ड असल्यास उत्पन्न प्रमाणपत्र लागत नाही; नवविवाहित व परराज्यात जन्मलेल्या अर्जदारांसाठी वेगळे पुरावे लागू होतात.",
+      "en": "The official checklist makes some proofs conditional. An income certificate is not needed with a yellow/orange ration card; separate proof rules apply to newly married applicants and applicants born outside Maharashtra."
+    },
+    "sources": [
+      {
+        "mr": "लाडकी बहीण: आवश्यक कागदपत्रे",
+        "en": "Ladki Bahin: required documents",
+        "url": "https://ladakibahin.maharashtra.gov.in/required_documents"
+      },
+      {
+        "mr": "महिला व बाल विकास विभाग",
+        "en": "Women and Child Development Department",
+        "url": "https://womenchild.maharashtra.gov.in/"
+      }
+    ]
+  },
+  {
+    "id": "sgy",
+    "name": "संजय गांधी निराधार अनुदान योजना",
+    "en": "Sanjay Gandhi Niradhar",
+    "benefit": "₹१,५०० / महिना (अंदाजे)",
+    "rules": [
+      {
+        "any": [
+          {
+            "f": "age",
+            "op": "gte",
+            "v": 65
+          },
+          {
+            "f": "widow",
+            "op": "eq",
+            "v": true
+          }
+        ],
+        "label": "वय ६५+ किंवा विधवा"
+      },
+      {
+        "f": "income",
+        "op": "lte",
+        "v": 21000,
+        "label": "वार्षिक उत्पन्न ₹२१,०००पर्यंत"
+      }
+    ],
+    "docs": [
+      {
+        "id": "aadhaar",
+        "name": {
+          "mr": "आधार कार्ड",
+          "en": "Aadhaar card"
+        },
+        "purpose": {
+          "mr": "अर्जदाराची ओळख पटवण्यासाठी; नागरिक अर्जात ओळख पुरावा म्हणून स्वीकारले आहे.",
+          "en": "Identity proof; accepted in the official citizen application."
+        },
+        "where": {
+          "mr": "UIDAI / आधार सेवा केंद्र.",
+          "en": "UIDAI / Aadhaar Seva Kendra."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "jobcard",
+        "name": {
+          "mr": "मनरेगा जॉब कार्ड (पर्यायी ओळख पुरावा)",
+          "en": "MGNREGA job card (alternative ID proof)"
+        },
+        "purpose": {
+          "mr": "ओळख पडताळणीसाठी पर्यायी पुरावा.",
+          "en": "Alternative identity proof."
+        },
+        "where": {
+          "mr": "ग्रामपंचायत / मनरेगा कार्यक्रम अधिकारी.",
+          "en": "Gram Panchayat / MGNREGA Programme Officer."
+        },
+        "required": "conditional",
+        "note": {
+          "mr": "आधाराऐवजी नागरिक अर्जात दिलेल्या पर्यायांपैकी एक.",
+          "en": "One of the alternatives shown in the official citizen application."
+        }
+      },
+      {
+        "id": "age",
+        "name": {
+          "mr": "वयाचा पुरावा",
+          "en": "Age proof"
+        },
+        "purpose": {
+          "mr": "वयोमर्यादेची पडताळणी.",
+          "en": "To verify the age condition."
+        },
+        "where": {
+          "mr": "जन्म नोंदणी कार्यालय, शाळा किंवा वैद्यकीय अधिकारी.",
+          "en": "Birth registrar, school or medical officer."
+        },
+        "required": "required",
+        "note": {
+          "mr": "जन्म दाखला किंवा शाळा सोडल्याचा दाखला; नागरिक अर्जात यापैकी एक मागितला आहे.",
+          "en": "Birth certificate extract or school leaving certificate; the citizen form asks for one."
+        }
+      },
+      {
+        "id": "income",
+        "name": {
+          "mr": "तहसीलदार उत्पन्न दाखला किंवा BPL यादीतील पुरावा",
+          "en": "Tahsildar income certificate or BPL-list proof"
+        },
+        "purpose": {
+          "mr": "कुटुंबाच्या उत्पन्न/दारिद्र्य स्थितीची पडताळणी.",
+          "en": "To verify family income / BPL status."
+        },
+        "where": {
+          "mr": "तहसील कार्यालय; BPL यादीची प्रमाणित प्रत ग्रामपंचायत/स्थानिक प्रशासनाकडून.",
+          "en": "Tahsil office; certified BPL-list copy from Gram Panchayat/local administration."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "address",
+        "name": {
+          "mr": "रहिवास/पत्ता पुरावा",
+          "en": "Residence / address proof"
+        },
+        "purpose": {
+          "mr": "महाराष्ट्रातील रहिवास व सध्याचा पत्ता पडताळण्यासाठी.",
+          "en": "To verify Maharashtra residence and current address."
+        },
+        "where": {
+          "mr": "ग्रामसेवक/तलाठी/मंडळाधिकारी; पर्याय म्हणून रेशनकार्ड, जॉब कार्ड किंवा मतदार ओळखपत्र.",
+          "en": "Gram Sevak/Talathi/Circle Officer; alternatives include ration card, job card or voter ID."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "widow",
+        "name": {
+          "mr": "पतीचे मृत्यू प्रमाणपत्र",
+          "en": "Husband’s death certificate"
+        },
+        "purpose": {
+          "mr": "विधवा या पात्रता प्रवर्गाचा पुरावा.",
+          "en": "Proof for the widow eligibility category."
+        },
+        "where": {
+          "mr": "ग्रामपंचायत / नगरपरिषद / महानगरपालिका जन्म-मृत्यू नोंदणी विभाग.",
+          "en": "Birth and Death Registrar at Gram Panchayat / municipal council / corporation."
+        },
+        "required": "conditional",
+        "note": {
+          "mr": "फक्त विधवा प्रवर्गात अर्ज करताना.",
+          "en": "Only for applicants applying under the widow category."
+        }
+      },
+      {
+        "id": "disability",
+        "name": {
+          "mr": "दिव्यांगत्व प्रमाणपत्र",
+          "en": "Disability certificate"
+        },
+        "purpose": {
+          "mr": "दिव्यांगत्व-आधारित पात्रता सिद्ध करण्यासाठी.",
+          "en": "To establish disability-based eligibility."
+        },
+        "where": {
+          "mr": "जिल्हा शल्यचिकित्सक / सक्षम वैद्यकीय प्राधिकरण.",
+          "en": "District Civil Surgeon / competent medical authority."
+        },
+        "required": "conditional",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "bank",
+        "name": {
+          "mr": "बँक खाते तपशील / पासबुक",
+          "en": "Bank account details / passbook"
+        },
+        "purpose": {
+          "mr": "मंजूर लाभ जमा करण्यासाठी.",
+          "en": "For payment of approved benefits."
+        },
+        "where": {
+          "mr": "बँक शाखेतून नाव, खाते क्रमांक व IFSC असलेले पासबुक/विवरण.",
+          "en": "Bank passbook/statement showing name, account number and IFSC."
+        },
+        "required": "recommended",
+        "note": {
+          "mr": "नागरिक अर्जात थेट दस्तऐवज म्हणून नाही; DBT व्यवहारासाठी तयार ठेवा.",
+          "en": "Not shown as a direct upload in the citizen form; keep ready for DBT."
+        }
+      }
+    ],
+    "checklistNote": {
+      "mr": "तहसीलदार/संजय गांधी निराधार शाखा प्रकरणानुसार पात्रतेचा पुरावा मागू शकते. विधवा, दिव्यांग, अनाथ किंवा इतर पात्र गटानुसार पात्रतेचे कागद वेगळे असतात.",
+      "en": "The Tahsildar / Sanjay Gandhi Niradhar branch may request proofs based on the case. Eligibility documents vary for widows, persons with disabilities, orphans and other covered groups."
+    },
+    "sources": [
+      {
+        "mr": "महाराष्ट्र शासन जिल्हा योजना माहिती",
+        "en": "Maharashtra district scheme information",
+        "url": "https://ahilyanagar.maharashtra.gov.in/%E0%A4%B8%E0%A4%82%E0%A4%9C%E0%A4%AF-%E0%A4%97%E0%A4%BE%E0%A4%82%E0%A4%A7%E0%A5%80-2/"
+      },
+      {
+        "mr": "अधिकृत नागरिक अर्ज: संजय गांधी/श्रावणबाळ",
+        "en": "Official citizen application: Sanjay Gandhi/Shravan Bal",
+        "url": "https://sjdservices.mahaonline.gov.in/en/Documents/AttachedDocument?str=5F815C8428D92F72D9E4870831FF7240C9135EF5D41651F50D2F3F6B4DCEEA105EF44050F239E3711EEBB3A89A190CE9CAD72D7DB6B5BAE908193C46F961B90F30E433C3486B274BC34BD8279A8FEF75C9CB8581FC69A7E4F926B8D45BBF52EEED5A8CBFED97403A1FEA55F14D0F1180BED338BD3FD58FCCEC393621AFF3AFA9F51E61E7856F1E4163400461952BE0B6F33A203D58DAABECEA48C37D2199220E"
+      }
+    ]
+  },
+  {
+    "id": "ignwps",
+    "name": "इंदिरा गांधी राष्ट्रीय विधवा निवृत्तिवेतन",
+    "en": "IGNWPS (Widow Pension)",
+    "benefit": "केंद्र + राज्य निवृत्तिवेतन / महिना",
+    "rules": [
+      {
+        "f": "widow",
+        "op": "eq",
+        "v": true,
+        "label": "विधवा आहात"
+      },
+      {
+        "f": "age",
+        "op": "between",
+        "v": [
+          40,
+          79
+        ],
+        "label": "वय ४०–७९ वर्षे"
+      },
+      {
+        "f": "ration",
+        "op": "in",
+        "v": [
+          "पिवळे",
+          "केशरी"
+        ],
+        "label": "पिवळे/केशरी रेशन कार्ड"
+      }
+    ],
+    "docs": [
+      {
+        "id": "widow",
+        "name": {
+          "mr": "पतीचे मृत्यू प्रमाणपत्र",
+          "en": "Husband’s death certificate"
+        },
+        "purpose": {
+          "mr": "विधवा स्थिती सिद्ध करण्यासाठी.",
+          "en": "To verify widow status."
+        },
+        "where": {
+          "mr": "ग्रामपंचायत / स्थानिक जन्म-मृत्यू नोंदणी कार्यालय.",
+          "en": "Gram Panchayat / local Birth and Death Registrar."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "bpl",
+        "name": {
+          "mr": "BPL यादीतील कुटुंबाचा पुरावा / रेशनकार्ड",
+          "en": "BPL-list proof / ration card"
+        },
+        "purpose": {
+          "mr": "कुटुंब दारिद्र्यरेषेखाली असल्याची अधिकृत पडताळणी.",
+          "en": "To confirm the family’s BPL status."
+        },
+        "where": {
+          "mr": "ग्रामपंचायत/पुरवठा कार्यालयात BPL नोंदीची प्रमाणित प्रत मागवा.",
+          "en": "Request a certified BPL-list extract from the Gram Panchayat / Food and Civil Supplies office."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "age",
+        "name": {
+          "mr": "वयाचा पुरावा",
+          "en": "Age proof"
+        },
+        "purpose": {
+          "mr": "४०–७९ वर्षे वयोगटाची पडताळणी.",
+          "en": "To verify the 40–79 age requirement."
+        },
+        "where": {
+          "mr": "जन्म दाखला, शाळा सोडल्याचा दाखला किंवा सक्षम वैद्यकीय अधिकाऱ्याचा दाखला.",
+          "en": "Birth certificate, school leaving certificate or certificate from a competent medical officer."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "residence",
+        "name": {
+          "mr": "महाराष्ट्र रहिवासाचा पुरावा",
+          "en": "Maharashtra residence proof"
+        },
+        "purpose": {
+          "mr": "योजनेच्या राज्य रहिवास अटीची पडताळणी.",
+          "en": "To verify state residence requirements."
+        },
+        "where": {
+          "mr": "ग्रामसेवक/तलाठी/मंडळाधिकारी यांचा रहिवास दाखला किंवा अधिवास प्रमाणपत्र.",
+          "en": "Residence certificate from Gram Sevak/Talathi/Circle Officer or domicile certificate."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "aadhaar",
+        "name": {
+          "mr": "आधार / सरकारी फोटो ओळखपत्र",
+          "en": "Aadhaar / government photo ID"
+        },
+        "purpose": {
+          "mr": "ओळख आणि नाव जुळवण्यासाठी.",
+          "en": "To verify identity and matching name."
+        },
+        "where": {
+          "mr": "UIDAI / आधार सेवा केंद्र; पर्यायी फोटो ओळखपत्र संबंधित सरकारी कार्यालयातून.",
+          "en": "UIDAI / Aadhaar Seva Kendra; alternatives from the relevant government office."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "bank",
+        "name": {
+          "mr": "बँक खाते तपशील / पासबुक",
+          "en": "Bank account details / passbook"
+        },
+        "purpose": {
+          "mr": "मंजूर पेन्शन DBT ने जमा करण्यासाठी.",
+          "en": "For pension payment by DBT."
+        },
+        "where": {
+          "mr": "बँक शाखेत नाव, खाते क्रमांक व IFSC असलेले पासबुक/विवरण घ्या.",
+          "en": "Get a passbook/statement with name, account number and IFSC from your bank."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      }
+    ],
+    "checklistNote": {
+      "mr": "अधिकृत योजनेनुसार वय ४०–७९, विधवा स्थिती आणि BPL यादीतील नाव महत्त्वाचे आहे. महाराष्ट्रात अर्ज जिल्हाधिकारी/तहसीलदार संजय गांधी निराधार शाखा/तलाठी कार्यालयात स्वीकारला जातो. स्थानिक शाखा अतिरिक्त पुरावे मागू शकते.",
+      "en": "The official scheme requires age 40–79, widow status and inclusion in the BPL list. Maharashtra applications go to the Collector, Tahsildar’s Sanjay Gandhi Niradhar branch or Talathi; the local office may request additional proof."
+    },
+    "sources": [
+      {
+        "mr": "महाराष्ट्र सामाजिक न्याय विभाग: विधवा निवृत्तीवेतन",
+        "en": "Maharashtra SJSA: Widow Pension Scheme",
+        "url": "https://sjsa.maharashtra.gov.in/en/scheme/indira-gandhi-national-widow-pension-scheme/"
+      },
+      {
+        "mr": "अधिकृत नागरिक अर्ज: संजय गांधी/श्रावणबाळ",
+        "en": "Official citizen application: Sanjay Gandhi/Shravan Bal",
+        "url": "https://sjdservices.mahaonline.gov.in/en/Documents/AttachedDocument?str=5F815C8428D92F72D9E4870831FF7240C9135EF5D41651F50D2F3F6B4DCEEA105EF44050F239E3711EEBB3A89A190CE9CAD72D7DB6B5BAE908193C46F961B90F30E433C3486B274BC34BD8279A8FEF75C9CB8581FC69A7E4F926B8D45BBF52EEED5A8CBFED97403A1FEA55F14D0F1180BED338BD3FD58FCCEC393621AFF3AFA9F51E61E7856F1E4163400461952BE0B6F33A203D58DAABECEA48C37D2199220E"
+      }
+    ]
+  },
+  {
+    "id": "mjp",
+    "name": "महात्मा फुले जन आरोग्य योजना",
+    "en": "MJPJAY / Ayushman Bharat",
+    "benefit": "₹५ लाखांपर्यंत मोफत उपचार / कुटुंब",
+    "rules": [
+      {
+        "f": "ration",
+        "op": "in",
+        "v": [
+          "पिवळे",
+          "केशरी"
+        ],
+        "label": "पिवळे/केशरी रेशन कार्ड"
+      },
+      {
+        "f": "income",
+        "op": "lte",
+        "v": 150000,
+        "label": "उत्पन्न ₹१.५ लाखांपर्यंत"
+      }
+    ],
+    "docs": [
+      {
+        "id": "health-card",
+        "name": {
+          "mr": "MJPJAY / आयुष्मान कार्ड किंवा पात्र रेशनकार्ड",
+          "en": "MJPJAY / Ayushman card or eligible ration card"
+        },
+        "purpose": {
+          "mr": "रुग्णालयात लाभार्थी कुटुंबाची पात्रता ओळखण्यासाठी.",
+          "en": "To identify the beneficiary family at a hospital."
+        },
+        "where": {
+          "mr": "आयुष्मान कार्ड अधिकृत पोर्टल/सेतू केंद्रातून; रेशनकार्ड पुरवठा विभागातून.",
+          "en": "Ayushman card via official portal/service centre; ration card from Food and Civil Supplies office."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "photo-id",
+        "name": {
+          "mr": "वैध सरकारी फोटो ओळखपत्र",
+          "en": "Valid government photo ID"
+        },
+        "purpose": {
+          "mr": "कार्डवरील नाव आणि उपचार घेणाऱ्या रुग्णाची ओळख जुळवण्यासाठी.",
+          "en": "To match the patient with the name on the eligibility card."
+        },
+        "where": {
+          "mr": "आधार, मतदार ओळखपत्र, पॅन, ड्रायव्हिंग लायसन्स, पासपोर्ट इ.",
+          "en": "Aadhaar, voter ID, PAN, driving licence, passport, etc."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "birth",
+        "name": {
+          "mr": "मुलासाठी जन्म प्रमाणपत्र",
+          "en": "Birth certificate for a child"
+        },
+        "purpose": {
+          "mr": "कार्ड/रेशनकार्डवर नाव नसलेल्या नवजात मुलाची नोंद सिद्ध करण्यासाठी.",
+          "en": "To establish a newborn child whose name is not yet on the card/ration card."
+        },
+        "where": {
+          "mr": "ग्रामपंचायत / नगरपालिका जन्म नोंदणी कार्यालय.",
+          "en": "Birth Registrar at Gram Panchayat / municipality."
+        },
+        "required": "conditional",
+        "note": {
+          "mr": "नवजात/कार्डावर नाव नसलेल्या मुलासाठी.",
+          "en": "For a newborn / child not yet listed on the card."
+        }
+      },
+      {
+        "id": "medical",
+        "name": {
+          "mr": "डॉक्टरांचे रेफरल आणि उपचार नोंदी",
+          "en": "Doctor referral and medical records"
+        },
+        "purpose": {
+          "mr": "रेफरल मार्गाने आल्यास प्राथमिक तपासणी, निदान व उपचारासाठी.",
+          "en": "For initial assessment and treatment when referred."
+        },
+        "where": {
+          "mr": "PHC/सरकारी रुग्णालय किंवा उपचार करणाऱ्या डॉक्टरांकडून.",
+          "en": "From a PHC/government hospital or treating doctor."
+        },
+        "required": "recommended",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "category-proof",
+        "name": {
+          "mr": "पात्रता श्रेणीनुसार अतिरिक्त पुरावा",
+          "en": "Additional proof for your eligibility category"
+        },
+        "purpose": {
+          "mr": "MJPJAYच्या वेगवेगळ्या लाभार्थी श्रेणींसाठी योग्य पात्रता व ओळख पुरावा दाखवण्यासाठी.",
+          "en": "To establish eligibility and identity under the different MJPJAY beneficiary categories."
+        },
+        "where": {
+          "mr": "पांढरे रेशनकार्ड नसल्यास तहसीलदारांचे अधिवास प्रमाणपत्र; कर्मचारी/संस्था श्रेणीसाठी संबंधित संस्थेचे ओळखपत्र; अपघात प्रकरणात रुग्णालयाचे geo-tagged फोटो व पोलिसांना दिलेल्या माहितीची प्रत.",
+          "en": "If you lack a white ration card, obtain a domicile certificate from the Tahsildar. For employee/institution categories, bring the relevant organization ID. For accident cases, the hospital provides geo-tagged photos and a copy of its police intimation."
+        },
+        "required": "conditional",
+        "note": {
+          "mr": "श्रेणी B: आयुष्मान कार्ड किंवा पांढरे रेशनकार्ड; पांढरे कार्ड नसल्यास अधिवास/तहसीलदार दाखला, स्वयंघोषणापत्र व फोटो ओळखपत्र. श्रेणी C: संबंधित संस्थेचे वैध ओळखपत्र व फोटो ओळखपत्र. श्रेणी D: अपघातासाठी रुग्णालयाचे geo-tagged फोटो, पोलिसांना माहिती दिल्याची प्रत व आधार/मतदार/पॅन/पासपोर्ट. तुमच्या श्रेणीची अद्ययावत यादी आरोग्यमित्राकडून तपासा.",
+          "en": "Category B: Ayushman card or white ration card; without a white card, domicile/Tahsildar certificate, self-declaration and photo ID. Category C: valid ID from the relevant organization plus photo ID. Category D: for accidents, hospital geo-tagged photos, police intimation copy and Aadhaar/voter ID/PAN/passport. Confirm the current category list with the hospital Arogyamitra."
+        }
+      }
+    ],
+    "checklistNote": {
+      "mr": "MJPJAYमध्ये पात्रता श्रेणीनुसार कागदपत्रे बदलतात. श्रेणी A मध्ये आयुष्मान कार्ड किंवा पिवळे/केशरी/अंत्योदय/अन्नपूर्णा रेशनकार्ड व फोटो ओळखपत्र; श्रेणी B मध्ये आयुष्मान कार्ड किंवा पांढरे रेशनकार्ड (पर्यायासाठी खालील टीप पहा); श्रेणी C मध्ये संबंधित संस्थेचे ओळखपत्र; श्रेणी D अपघात प्रकरणात रुग्णालयाची कागदपत्रे लागतात. उपचारासाठी वैद्यकीय नोंदीही सोबत ठेवा.",
+      "en": "Documents differ by MJPJAY category. Category A accepts an Ayushman card or yellow/orange/Antyodaya/Annapurna ration card plus photo ID; Category B accepts an Ayushman card or white ration card (see the note below for alternatives); Category C requires the relevant organization ID; Category D accident cases require hospital records. Carry medical records for treatment."
+    },
+    "sources": [
+      {
+        "mr": "MJPJAY: पात्रता व ओळख",
+        "en": "MJPJAY: eligibility and identification",
+        "url": "https://www.jeevandayee.gov.in/MJPJAY/FrontServlet?actionVal=RightFrame&mainMenu=About&page=undefined%3E%3E%3Cb%3ERGJAY%3C%2Fb%3E&pageName=RGJAY&requestType=CommonRH&subMenu=RGJAY"
+      },
+      {
+        "mr": "MJPJAY: वैध फोटो ओळखपत्रांची यादी",
+        "en": "MJPJAY: accepted photo ID list",
+        "url": "https://www.jeevandayee.gov.in/MJPJAY/RGJAYDocuments/IDPROOFLIST.pdf"
+      },
+      {
+        "mr": "MJPJAY: श्रेणीनुसार पात्रता व ओळख कागदपत्रे",
+        "en": "MJPJAY: category-wise eligibility and identification documents",
+        "url": "https://www.jeevandayee.gov.in/MJPJAY/FrontServlet?actionVal=RightFrame&mainMenu=MJPJAY_FAQs&page=undefined%3E%3E%3Cb%3EMJPJAY+FAQs%3C%2Fb%3E&pageName=MJPJAY_FAQs&requestType=CommonRH&subMenu=MJPJAY_FAQs"
+      },
+      {
+        "mr": "MJPJAY अधिकृत पोर्टल",
+        "en": "MJPJAY official portal",
+        "url": "https://www.jeevandayee.gov.in/"
+      }
+    ]
+  },
+  {
+    "id": "ujj",
+    "name": "पीएम उज्ज्वला योजना",
+    "en": "PM Ujjwala",
+    "benefit": "मोफत LPG जोडणी",
+    "rules": [
+      {
+        "f": "female",
+        "op": "eq",
+        "v": true,
+        "label": "महिला आहात"
+      },
+      {
+        "f": "noLpg",
+        "op": "eq",
+        "v": true,
+        "label": "घरी गॅस जोडणी नाही"
+      },
+      {
+        "f": "ration",
+        "op": "in",
+        "v": [
+          "पिवळे",
+          "केशरी"
+        ],
+        "label": "पिवळे/केशरी रेशन कार्ड"
+      }
+    ],
+    "docs": [
+      {
+        "id": "kyc",
+        "name": {
+          "mr": "KYC अर्ज फॉर्म",
+          "en": "KYC application form"
+        },
+        "purpose": {
+          "mr": "नवीन PMUY LPG जोडणीसाठी अर्ज आणि ग्राहक तपशील.",
+          "en": "Application and customer details for a new PMUY LPG connection."
+        },
+        "where": {
+          "mr": "PMUY पोर्टलवरून डाउनलोड करा किंवा जवळच्या LPG वितरकाकडून घ्या.",
+          "en": "Download from PMUY portal or collect from an LPG distributor."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "aadhaar",
+        "name": {
+          "mr": "अर्जदाराचे आधार कार्ड",
+          "en": "Applicant’s Aadhaar card"
+        },
+        "purpose": {
+          "mr": "मुख्य अर्जदाराची ओळख पडताळणी.",
+          "en": "Identity verification of the applicant."
+        },
+        "where": {
+          "mr": "UIDAI / आधार सेवा केंद्र.",
+          "en": "UIDAI / Aadhaar Seva Kendra."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "family",
+        "name": {
+          "mr": "रेशनकार्ड / कुटुंब रचना पुरावा",
+          "en": "Ration card / family composition proof"
+        },
+        "purpose": {
+          "mr": "घरातील सदस्यांची नावे आणि प्रौढ सदस्य निश्चित करण्यासाठी.",
+          "en": "To establish household members and identify adults."
+        },
+        "where": {
+          "mr": "राज्य रेशनकार्ड किंवा शासनाने दिलेला कुटुंब तपशील दस्तऐवज. स्थलांतरित अर्जदारासाठी विहित स्वयंघोषणा.",
+          "en": "State ration card or government family-composition document; prescribed self-declaration for migrants."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "adult-aadhaar",
+        "name": {
+          "mr": "कुटुंबातील सर्व प्रौढ सदस्यांचे आधार",
+          "en": "Aadhaar of all adult household members"
+        },
+        "purpose": {
+          "mr": "KYC मधील प्रौढ सदस्यांशी आधार क्रमांक जोडण्यासाठी.",
+          "en": "To match adult household members in KYC."
+        },
+        "where": {
+          "mr": "प्रत्येक सदस्याचे आधार कार्ड/UIDAI.",
+          "en": "Each member’s Aadhaar card / UIDAI."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "address",
+        "name": {
+          "mr": "पत्ता पुरावा (आधारवरील पत्ता वेगळा असल्यास)",
+          "en": "Address proof (if different from Aadhaar)"
+        },
+        "purpose": {
+          "mr": "LPG जोडणीच्या सध्याच्या पत्त्याची पडताळणी.",
+          "en": "To verify the current address for the LPG connection."
+        },
+        "where": {
+          "mr": "PMUY KYC मधील मान्य पुरावा; स्थलांतरितांसाठी Annexure-I स्वयंघोषणा.",
+          "en": "Accepted proof listed in PMUY KYC; Annexure-I self-declaration for migrants."
+        },
+        "required": "conditional",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "bank",
+        "name": {
+          "mr": "बँक पासबुक किंवा रद्द केलेला धनादेश",
+          "en": "Bank passbook or cancelled cheque"
+        },
+        "purpose": {
+          "mr": "खाते व IFSC तपशील देण्यासाठी आणि DBT साठी.",
+          "en": "For account/IFSC details and DBT."
+        },
+        "where": {
+          "mr": "बँक शाखेतून नाव व खाते तपशील असलेला पुरावा.",
+          "en": "Get account proof showing name and account details from your bank."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "deprivation",
+        "name": {
+          "mr": "गरीब कुटुंबाची वंचितता स्वयंघोषणा",
+          "en": "Deprivation declaration for poor household"
+        },
+        "purpose": {
+          "mr": "PMUY पात्र गरीब कुटुंबाची स्वयंघोषणा.",
+          "en": "Applicant declaration that the household meets PMUY deprivation criteria."
+        },
+        "where": {
+          "mr": "विहित PMUY नमुना अधिकृत पोर्टल किंवा LPG वितरकाकडून.",
+          "en": "Prescribed PMUY form from official portal or LPG distributor."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      }
+    ],
+    "checklistNote": {
+      "mr": "PMUY 2.0 च्या अधिकृत यादीप्रमाणेच खालील कागदपत्रे दिली आहेत. कुटुंबातील प्रौढ सदस्यांचे आधार आणि पत्त्यात फरक असल्यास पर्यायी पत्ता पुरावा लागू शकतो.",
+      "en": "The list below follows the official PMUY 2.0 checklist. Aadhaar for adult household members is required; alternate address proof may be needed if the current address differs."
+    },
+    "sources": [
+      {
+        "mr": "PMUY 2.0: अधिकृत अर्ज व कागदपत्रे",
+        "en": "PMUY 2.0: official application and documents",
+        "url": "https://pmuy.gov.in/ujjwala2.html"
+      },
+      {
+        "mr": "PMUY अधिकृत FAQ",
+        "en": "PMUY official FAQ",
+        "url": "https://pmuy.gov.in/faq.html"
+      }
+    ]
+  },
+  {
+    "id": "awas",
+    "name": "प्रधानमंत्री आवास योजना (ग्रामीण)",
+    "en": "PMAY-G",
+    "benefit": "घरकुलासाठी ₹१.२–१.३ लाख मदत",
+    "rules": [
+      {
+        "f": "kutcha",
+        "op": "eq",
+        "v": true,
+        "label": "कच्चे घर / घर नाही"
+      },
+      {
+        "f": "ration",
+        "op": "in",
+        "v": [
+          "पिवळे",
+          "केशरी"
+        ],
+        "label": "पिवळे/केशरी रेशन कार्ड"
+      },
+      {
+        "f": "taxpayer",
+        "op": "eq",
+        "v": false,
+        "label": "कुटुंबात आयकरदाता नाही"
+      }
+    ],
+    "docs": [
+      {
+        "id": "selection",
+        "name": {
+          "mr": "PMAY-G प्रतीक्षा यादी / मंजुरी तपशील",
+          "en": "PMAY-G waitlist / sanction details"
+        },
+        "purpose": {
+          "mr": "लाभार्थी निवड व नोंदणी स्थिती पडताळण्यासाठी.",
+          "en": "To confirm selection and registration status."
+        },
+        "where": {
+          "mr": "ग्रामपंचायत/ग्रामसभा सूचना किंवा PMAY-G/AwaasSoft मधील PMAY-G ID.",
+          "en": "Gram Panchayat/Gram Sabha notice or PMAY-G ID from PMAY-G/AwaasSoft."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "jobcard",
+        "name": {
+          "mr": "मनरेगा जॉब कार्ड क्रमांक",
+          "en": "MGNREGA job card number"
+        },
+        "purpose": {
+          "mr": "निवडलेल्या लाभार्थ्याच्या AwaasSoft नोंदणीतील अनिवार्य तपशील.",
+          "en": "Mandatory detail in AwaasSoft registration for selected beneficiaries."
+        },
+        "where": {
+          "mr": "ग्रामपंचायत किंवा मनरेगा कार्यालय; जॉब कार्ड प्रत सोबत ठेवा.",
+          "en": "Gram Panchayat or MGNREGA office; keep the job card copy."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "bank",
+        "name": {
+          "mr": "बँक / पोस्ट ऑफिस खाते तपशील",
+          "en": "Bank / post office account details"
+        },
+        "purpose": {
+          "mr": "मंजूर हप्ते जमा करण्यासाठी; खाते तपासले जाते.",
+          "en": "For sanctioned instalments; account is validated."
+        },
+        "where": {
+          "mr": "पासबुक किंवा खाते विवरण, लाभार्थ्याच्या नावासह.",
+          "en": "Passbook or account statement in beneficiary’s name."
+        },
+        "required": "required",
+        "note": {
+          "mr": "",
+          "en": ""
+        }
+      },
+      {
+        "id": "aadhaar",
+        "name": {
+          "mr": "आधार क्रमांक व संमती",
+          "en": "Aadhaar number and consent"
+        },
+        "purpose": {
+          "mr": "e-KYC / Aadhaar आधारित DBT पडताळणीसाठी.",
+          "en": "For e-KYC / Aadhaar-based DBT verification."
+        },
+        "where": {
+          "mr": "UIDAI / आधार सेवा केंद्र.",
+          "en": "UIDAI / Aadhaar Seva Kendra."
+        },
+        "required": "conditional",
+        "note": {
+          "mr": "मार्गदर्शक तत्त्वांनुसार संमती घेऊन जोडला जातो; सर्वेक्षण SOP मध्ये e-KYC असते.",
+          "en": "Linked with beneficiary consent under guidelines; survey SOP requires e-KYC."
+        }
+      },
+      {
+        "id": "mobile",
+        "name": {
+          "mr": "मोबाईल क्रमांक",
+          "en": "Mobile number"
+        },
+        "purpose": {
+          "mr": "सर्वेक्षण/मंजुरी संदेश व संपर्कासाठी.",
+          "en": "For survey/sanction messages and contact."
+        },
+        "where": {
+          "mr": "सक्रिय मोबाईल क्रमांक द्या.",
+          "en": "Provide an active mobile number."
+        },
+        "required": "optional",
+        "note": {
+          "mr": "मार्गदर्शकात उपलब्ध असल्यास नोंदवण्यास सांगितले आहे.",
+          "en": "Guidelines say to record it wherever available."
+        }
+      },
+      {
+        "id": "house-survey",
+        "name": {
+          "mr": "घर व बांधकाम स्थळाचे फोटो / geo-tag",
+          "en": "House and proposed-site photos / geo-tag"
+        },
+        "purpose": {
+          "mr": "Awaas+ survey मधील घर व प्रस्तावित बांधकाम स्थळाची नोंद.",
+          "en": "Records the house and proposed construction site in the Awaas+ survey."
+        },
+        "where": {
+          "mr": "अधिकृत सर्वेक्षक Awaas+ अॅपमधून फोटो घेतो; स्वतः कागदी प्रमाणपत्र आणण्याची गरज नाही.",
+          "en": "Captured by an authorized surveyor in the Awaas+ app; no separate paper certificate is required."
+        },
+        "required": "conditional",
+        "note": {
+          "mr": "सर्वेक्षण/पडताळणीच्या टप्प्यावर आवश्यक.",
+          "en": "Required at survey/verification stage."
+        }
+      }
+    ],
+    "checklistNote": {
+      "mr": "PMAY-G लाभार्थी प्रामुख्याने अधिकृत सर्वेक्षण/प्रतीक्षा यादी व ग्रामसभेच्या निवडीनंतर नोंदवले जातात; हा सर्वांसाठी खुला थेट अर्ज नाही. खालील कागद/तपशील निवडलेल्या लाभार्थ्याच्या AwaasSoft नोंदणी व हप्ता वितरणासाठी आहेत. जॉब कार्ड क्रमांक व बँक तपशील नोंदणीवेळी आवश्यक आहेत; आधार संमतीनुसार जोडला जातो.",
+      "en": "PMAY-G beneficiaries are generally identified through official surveys/waitlists and Gram Sabha selection; it is not an open walk-in application. These items are for registration and payment after selection. Job-card number and bank details are recorded at registration; Aadhaar is linked with consent."
+    },
+    "sources": [
+      {
+        "mr": "PMAY-G अंमलबजावणी मार्गदर्शक तत्त्वे",
+        "en": "PMAY-G implementation guidelines",
+        "url": "https://pmayg.dord.gov.in/netiayHome/Uploaded/Guidelines-English_Book_Final.pdf"
+      },
+      {
+        "mr": "Awaas+ 2024 सर्वेक्षण SOP",
+        "en": "Awaas+ 2024 survey SOP",
+        "url": "https://pmayg.dord.gov.in/netiay/writereaddata/Circulars/SOP_AwaasPlus2024.pdf"
+      }
+    ]
+  }
+]
